@@ -2,7 +2,7 @@ from app import add, subtract, multiply
 
 
 def test_add():
-    assert add(5, 3) == 99
+    assert add(5, 3) == 8
 
 
 def test_subtract():
